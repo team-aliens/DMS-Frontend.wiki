@@ -19,4 +19,4 @@
 
 # Branch Naming Rule
 Branch는 `{issueNumber}/{feature_name}` 형식을 따른다.  
-ex) #01/Login_Publishing
+ex) #01/login_publishing
