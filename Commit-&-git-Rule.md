@@ -1,4 +1,4 @@
-# Commit Rule
+## Commit Rule
 ```
 - feat: 새로운 기능의 추가
 - fix: 버그 수정
@@ -9,14 +9,13 @@
 - chore: 빌드 업무 수정, 패키지 매니저 수정(ex .gitignore 수정 같은 경우)
 ```
 
-# Merge
-### squash merge를 사용합니다
+## Git Merge
 
-# Trunk Based Development
+## Trunk Based Development
 <div align="center">
     <img src="https://user-images.githubusercontent.com/101508006/233106844-0127de41-c2e6-491b-b77e-56bec176fca6.png" />
 </div>
 
-# Branch Naming Rule
+## Branch Naming Rule
 Branch는 `{issueNumber}/{feature_name}` 형식을 따른다.  
 ex) #01/login_publishing
