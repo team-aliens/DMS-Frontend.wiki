@@ -1,4 +1,4 @@
-Welcome to the DMS wiki!
+DMS 개발 문서 입니다.
 
 [코드 컨벤션](https://github.com/team-aliens/DMS/wiki/Code-Convention)
 
