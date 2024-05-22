@@ -94,3 +94,49 @@ ex)enum Fruit {
 // union type
 type Fruit = "apple" | "banana" | "orange";
 ```
+
+## async / await
+```
+async 함수 안에는 await을 필수로 사용합니다.
+```
+
+## 이전 값 참조 
+- useState 배열 혹은 객체의 값을 변화 시킬 때 이전 값 사용하기
+```typescript
+//ex
+const [form, setForm] = useState([]);
+const a = "a"
+    
+setForm([...form, a]) ❌
+setForm((prev) => [...prev, a]) ✅
+```
+
+## 익명함수
+- onClick과 같은 이벤트에서 익명함수 넣지 않기
+```typescript 
+//ex
+
+function a() {
+	console.log('hello')
+}
+
+<div onClick={() => console.log('hello')}></div> ❌
+<div onClick={a}></div> ✅
+```
+
+## 객체 리턴 값
+- 객체 리턴 값들은 이름 바꿔서 사용하기
+```typescript
+//ex
+function a() {
+	return {
+		b: "data", 
+		c: "jikwan"
+	}
+
+const {b, c} = a(); ❌
+const {b: data, c: detail} = a(); ✅
+```
+
+## props drilling
+``` props drilling 횟수를 3회로 제한 합니다.```
