@@ -13,10 +13,8 @@
 
 ## Git Merge
 
-### TBD - Trunk Based Development
-<div align="center">
-    <img src="https://user-images.githubusercontent.com/101508006/233106844-0127de41-c2e6-491b-b77e-56bec176fca6.png" />
-</div>
+### Git-flow
+![image](https://github.com/user-attachments/assets/f080cdae-8d40-473e-a7a6-ccc16561ab43)
 
 ## Branch Naming Rule
 Branch는 `{issueNumber}/{feature_name}` 형식을 따른다.  
