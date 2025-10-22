@@ -6,3 +6,6 @@
 
 3기 개발자 - 
 [김주원](https://github.com/Juone2) | [이의진](https://github.com/eejx0)
+
+4기 개발자 -
+[정승우](https://github.com/seungw0o)
